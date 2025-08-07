@@ -1,0 +1,39 @@
+.gusto{
+    display: flex;
+    justify-content: center;
+    font-family: sans-serif;
+    color: rgb(255, 136, 45);
+}
+.info{
+    display: flex;
+    justify-content: center;
+    font-size: larger;
+}
+.gusto2{
+    display: flex;
+    justify-content: center;
+    margin-top: 4rem;
+}
+.middle{
+    display: flex;
+    justify-content: center;
+}
+.hello{
+    width: 4rem;
+    margin-left: 0rem;
+}
+.madhav{
+    color: #312c51;
+    font-size: large;
+}
+.alliswell{
+        margin-top: 4rem;
+}
+body{
+    background-color:  #f2edec;
+}
+fieldset{
+    background-color: #ffffff;
+    margin-right: 8%;
+    margin-left: 8%;
+}
